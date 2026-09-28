@@ -1,0 +1,41 @@
+stop_id,label,lat,lon,kind,tier,clearance_m,width_m,base_safety,slope_percent,traffic_band,route_access,near_node
+SS01,Gandhipuram Designated Parking,11.0171,76.9568,designated_parking,A,42,9.0,0.98,0.0,low,True,gandhipuram
+SS02,Rathinapuri Wide Shoulder,11.022,76.9552,wide_shoulder,A,35,7.0,0.9,0.5,medium,True,rathinapuri
+SS03,Saibaba Colony Parking Lane,11.029,76.946,parking_lane,B,24,6.0,0.78,0.2,low,True,saibaba_colony
+SS04,R.S. Puram Roadside Pull-off,11.0134,76.9562,roadside_pull_off,B,27,6.5,0.82,-0.6,medium,True,rs_puram
+SS05,Town Hall Service Bay,10.997,76.9618,service_area,A,45,10.0,0.96,-0.4,medium,True,town_hall
+SS06,Ukkadam Parking Area,10.992,76.9586,designated_parking,A,50,12.0,0.97,-0.2,medium,True,ukkadam
+SS07,Sungam Wide Shoulder,10.9913,76.9708,wide_shoulder,A,32,7.5,0.88,1.1,medium,True,sungam
+SS08,Ramanathapuram Service Road,10.9974,77.0144,service_road,B,30,7.0,0.8,0.8,medium,True,ramanathapuram
+SS09,Singanallur Rest/Bus Bay,11.0002,77.0308,rest_area,A,55,11.0,0.98,0.3,high,True,singanallur
+SS10,Hope College Parking,11.0249,76.9994,designated_parking,A,60,13.0,0.99,0.1,medium,True,hope_college
+SS11,Peelamedu Service Lane,11.0252,77.0088,service_road,B,28,6.5,0.84,-0.2,medium,True,peelamedu
+SS12,Airport Service Area,11.0302,77.0437,service_area,A,70,16.0,0.99,0.4,medium,True,airport
+SS13,Sitra Layby,11.0452,77.0485,layby,A,65,14.0,0.97,0.8,low,True,sitra
+SS14,Ganapathy Wide Road,11.0438,76.9866,wide_residential_road,B,25,7.0,0.76,-0.5,medium,True,ganapathy
+SS15,Vilankurichi Pull-off,11.0454,77.0006,roadside_pull_off,B,26,6.8,0.8,0.7,low,True,vilankurichi
+SS16,Lakshmi Mills Parking,11.0054,76.9804,designated_parking,A,48,10.0,0.95,-0.5,medium,True,lancaster
+SS17,Race Course Road Bay,11.0037,76.9675,wide_shoulder,A,36,8.0,0.91,-0.3,medium,True,race_course
+SS18,Sungam Junction Pull-off,10.9932,76.9746,roadside_pull_off,B,22,6.0,0.74,0.1,high,True,sungam_jn
+SS19,Karumbukkadai Low-speed Road,10.9853,76.9455,low_speed_road,C,22,6.5,0.62,-0.8,low,True,karumbukkadai
+SS20,Kuniyamuthur Wide Shoulder,10.9658,76.9525,wide_shoulder,A,30,7.5,0.88,1.0,medium,True,kuniyamuthur
+SS21,Trichy Road Junction Parking,10.9943,76.9655,designated_parking,A,40,9.0,0.94,-0.3,medium,True,trichy_road_jn
+SS22,Brookefields Mall Parking,11.0235,76.993,designated_parking,A,55,12.0,0.97,0.1,medium,True,brookefields
+SS23,Fun Republic Parking,11.0282,77.026,designated_parking,A,50,11.0,0.96,0.2,medium,True,fun_republic
+SS24,Tidel Park Service Road,11.0125,77.019,service_road,A,45,10.0,0.95,0.1,medium,True,tidel_park
+SS25,Nava India Wide Shoulder,11.0325,76.971,wide_shoulder,B,28,7.0,0.82,-0.3,medium,True,nava_india
+SS26,Vadavalli Rest Area,10.9705,76.939,rest_area,B,30,7.5,0.8,1.5,low,True,vadavalli
+SS27,Kavundampalayam Pull-off,11.0448,76.994,roadside_pull_off,B,25,6.5,0.78,0.2,low,True,kavundampalayam
+SS28,Ondipudur Service Lane,10.9985,77.023,service_road,B,30,7.0,0.82,0.3,medium,True,ondipudur
+SS29,Goldwins Parking Bay,11.0042,76.975,parking_lane,A,38,9.0,0.92,-0.2,medium,True,goldwins
+SS30,Gandhipuram Bus Stand Bay,11.0192,76.961,service_area,A,52,12.0,0.96,0.1,high,True,gandhipuram_bus_stand
+SS31,Avinashi Road Wide Shoulder,11.0215,76.984,wide_shoulder,A,35,8.0,0.88,0.2,medium,True,avanashi_road_jn
+SS32,Saibaba Junction Pull-off,11.0272,76.949,roadside_pull_off,B,24,6.5,0.79,0.1,low,True,saibaba_junction
+SS33,Sivananda Colony Roadside,11.0288,76.954,roadside_pull_off,B,22,6.0,0.76,0.3,low,True,sivananda_colony
+SS34,Race Course Inner Bay,11.004,76.968,parking_lane,A,40,9.5,0.93,-0.1,medium,True,race_course
+SS35,Sungam Junction Parking,10.9935,76.975,designated_parking,A,42,9.0,0.91,0.2,medium,True,sungam_jn
+SS36,Lancaster Service Road,11.006,76.981,service_road,B,30,7.5,0.84,-0.3,medium,True,lancaster
+SS37,Sowripalayam Wide Road,11.0055,77.001,wide_shoulder,B,28,7.0,0.8,0.2,low,True,sowripalayam
+SS38,Hope College Bus Bay,11.025,77.001,service_area,A,48,11.0,0.95,0.1,medium,True,hope_college
+SS39,Ramanathapuram Parking,10.9975,77.016,designated_parking,A,44,10.0,0.93,0.4,medium,True,ramanathapuram
+SS40,Trichy Road Wide Shoulder,10.995,76.966,wide_shoulder,B,26,7.0,0.83,-0.5,medium,True,trichy_road_jn

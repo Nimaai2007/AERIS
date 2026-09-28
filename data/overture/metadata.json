@@ -1,0 +1,22 @@
+{
+  "provider": "Overture Maps Foundation",
+  "theme": "transportation",
+  "types": [
+    "segment",
+    "connector"
+  ],
+  "bbox": [
+    76.9,
+    10.96,
+    77.085,
+    11.07
+  ],
+  "segments_used": 54272,
+  "connector_features": 50221,
+  "graph_nodes": 50061,
+  "directed_edges": 122302,
+  "segments_with_transition_restrictions": 4,
+  "generated_utc": "2026-09-09T20:40:28.696517+00:00",
+  "attribution": "Overture Maps Foundation; source information is retained in raw Overture data.",
+  "note": "AERIS uses connector-based topology and Overture segment orientation. Explicit prohibited transitions are retained in the edge dataset for transition-aware routing extensions."
+}

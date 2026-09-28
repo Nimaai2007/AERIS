@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>AERIS — Emergency Route Intelligence System</title>
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <div class="brand-mark">A</div>
+      <div><strong>AERIS</strong><span>Autonomous Emergency Route Intelligence System</span></div>
+    </div>
+    <div class="header-right"><span id="systemStatus" class="pill ok">SYSTEM READY</span><span id="algoBadge"
+        class="pill neutral">ROUTING: STANDBY</span><span class="pill subtle">OVERTURE LOCAL GRAPH</span></div>
+  </header>
+  <main class="shell">
+    <section class="map-panel">
+      <div id="map"></div>
+      <div class="map-overlay summary">
+        <div class="eyebrow">ROUTE STATUS</div>
+        <div id="routeHeadline" class="headline">No route planned</div>
+        <div class="summary-grid">
+          <div><b id="routeDistance">—</b><span>distance</span></div>
+          <div><b id="routeCost">—</b><span>cost</span></div>
+          <div><b id="routeNodes">—</b><span>nodes</span></div>
+          <div><b id="roadMode">—</b><span>road data</span></div>
+        </div>
+      </div>
+      <div class="map-overlay legend">
+        <div><i class="line blue"></i>A* route</div>
+        <div><i class="line orange"></i>D* Lite / emergency route</div>
+        <div><i class="dot green"></i>Safe spot</div>
+        <div><i class="dot red"></i>Dynamic event</div>
+      </div>
+      <div id="mapHint" class="map-overlay hint">Plan a route to start</div>
+    </section>
+    <aside class="sidebar">
+      <section class="card">
+        <div class="card-title"><span>01</span>
+          <div>
+            <h2>Route Planning</h2>
+          </div>
+        </div>
+        <div class="fields">
+          <div><label>Start</label><select id="start"></select></div>
+          <div><label>Destination</label><select id="destination"></select></div>
+        </div>
+        <button id="routeBtn" class="primary">Generate Route</button>
+        <div id="routeMessage" class="message">Ready.</div>
+      </section>
+      <section class="card">
+        <div class="card-title"><span>02</span>
+          <div>
+            <h2>Manual Vehicle Position</h2>
+          </div>
+        </div>
+        <div class="speed"><b id="speedVal">50</b><span>km/h</span><input id="speed" type="range" min="10" max="100"
+            value="50"></div>
+        <div class="vehicle-row"><span id="vehicleDot" class="status-dot ok"></span><b id="vehicleText">MANUAL</b><span
+            id="vehiclePosition">Ready at start</span></div>
+        <button id="vehicleResetBtn" class="secondary" disabled>↺ Return vehicle to start</button>
+      </section>
+      <section class="card">
+        <div class="card-title"><span>03</span>
+          <div>
+            <h2>Dynamic Environment</h2>
+          </div>
+        </div>
+        <div class="event-grid"><button id="eventBlockBtn">🚧 Block Ahead</button><button id="eventTrafficBtn">🚦
+            Traffic Spike</button><button id="eventHazardBtn">⚠ Hazard Ahead</button><button id="eventReopenBtn">🟢
+            Reopen Road</button></div>
+      </section>
+      <section class="card">
+        <div class="card-title"><span>04</span>
+          <div>
+            <h2>Vehicle Failure</h2>
+          </div>
+        </div>
+        <div class="failure-grid"><button data-failure="brake_degradation">🛑 Brake</button><button
+            data-failure="steering_degradation">↪ Steering</button><button data-failure="engine_failure">⚙
+            Engine</button><button data-failure="traction_loss">◈ Traction</button><button data-failure="overheating">♨
+            Overheat</button><button data-failure="tire_problem">◌ Tire</button><button
+            data-failure="electrical_failure">ϟ Electrical</button></div>
+        <div id="failureModeInfo" class="message hidden"></div>
+        <div id="emergencyInfo" class="message">No emergency event active.</div>
+      </section>
+      <section class="card">
+        <div class="card-title"><span>05</span>
+          <div>
+            <h2>Algorithm Diagnostics</h2>
+          </div>
+        </div>
+        <div id="dstarStatus" class="message">Standby. Plan a route to initialize D* Lite.</div>
+        <div id="dstarMetrics" class="metrics hidden">
+          <div><b id="diagVertices">0</b><span>Vertices updated</span></div>
+          <div><b id="diagQueueOps">0</b><span>Queue ops</span></div>
+          <div><b id="diagTime">0 ms</b><span>Replan latency</span></div>
+          <div><b id="diagEdges">0</b><span>Edges changed</span></div>
+        </div>
+      </section>
+      <section class="card">
+        <div class="card-title"><span>06</span>
+          <div>
+            <h2>System Rationale</h2>
+          </div>
+        </div>
+        <div class="decision">
+          <b id="decisionTitle">Awaiting routing event</b>
+          <div id="decisionBody"><ul><li>Generate an initial route to see routing decisions.</li></ul></div>
+        </div>
+      </section>
+      <section class="card">
+        <div class="card-title"><span>07</span>
+          <div>
+            <h2>Benchmark Comparison</h2>
+          </div>
+        </div>
+        <button id="benchmarkBtn" class="secondary">⚡ Run Comparison Benchmark</button>
+        <div id="benchmarkResults" class="bench hidden"></div>
+      </section>
+    </aside>
+  </main>
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+  <script src="app.js?v=5.0"></script>
+</body>
+
+</html>

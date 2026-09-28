@@ -1,0 +1,8 @@
+file,purpose,source_note
+locations.csv,Named Coimbatore demo locations,Curated static project dataset
+roads.csv,Local graph edges and hazards,Derived/curated from Coimbatore road corridors; not live
+safe_stops.csv,Emergency stopping candidates,Curated static demo candidates
+hazards.csv,Static point hazards,Curated static demo hazards
+traffic_profiles.csv,Time-of-day congestion profile,Static model; not live traffic
+elevation.csv,Node elevations used for slope-aware scoring,Static approximation for prototype
+road_restrictions.csv,Hard restrictions,Prototype rules

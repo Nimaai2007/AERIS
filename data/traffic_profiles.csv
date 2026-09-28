@@ -1,0 +1,25 @@
+region_id,region_name,time_period,congestion
+central,Gandhipuram/Town Hall/Ukkadam,morning_peak,0.89
+central,Gandhipuram/Town Hall/Ukkadam,midday,0.58
+central,Gandhipuram/Town Hall/Ukkadam,afternoon,0.52
+central,Gandhipuram/Town Hall/Ukkadam,evening_peak,0.93
+central,Gandhipuram/Town Hall/Ukkadam,night,0.22
+central,Gandhipuram/Town Hall/Ukkadam,weekend,0.40
+east,Avinashi Road/Peelamedu/Singanallur,morning_peak,0.84
+east,Avinashi Road/Peelamedu/Singanallur,midday,0.55
+east,Avinashi Road/Peelamedu/Singanallur,afternoon,0.48
+east,Avinashi Road/Peelamedu/Singanallur,evening_peak,0.88
+east,Avinashi Road/Peelamedu/Singanallur,night,0.15
+east,Avinashi Road/Peelamedu/Singanallur,weekend,0.35
+north,Ganapathy/Vilankurichi/Sitra,morning_peak,0.62
+north,Ganapathy/Vilankurichi/Sitra,midday,0.38
+north,Ganapathy/Vilankurichi/Sitra,afternoon,0.34
+north,Ganapathy/Vilankurichi/Sitra,evening_peak,0.68
+north,Ganapathy/Vilankurichi/Sitra,night,0.12
+north,Ganapathy/Vilankurichi/Sitra,weekend,0.28
+southwest,Karumbukkadai/Kuniyamuthur/Perur,morning_peak,0.55
+southwest,Karumbukkadai/Kuniyamuthur/Perur,midday,0.32
+southwest,Karumbukkadai/Kuniyamuthur/Perur,afternoon,0.30
+southwest,Karumbukkadai/Kuniyamuthur/Perur,evening_peak,0.60
+southwest,Karumbukkadai/Kuniyamuthur/Perur,night,0.10
+southwest,Karumbukkadai/Kuniyamuthur/Perur,weekend,0.22

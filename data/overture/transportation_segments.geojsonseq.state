@@ -1,0 +1,14 @@
+{
+  "last_release": "2026-08-19.0",
+  "last_run": "2026-09-09T20:40:16.976842+00:00",
+  "theme": "transportation",
+  "type": "segment",
+  "bbox": {
+    "xmin": 76.9,
+    "ymin": 10.96,
+    "xmax": 77.085,
+    "ymax": 11.07
+  },
+  "backend": "geojsonseq",
+  "output": "C:\\Users\\ritwi\\Downloads\\AERIS_v4_Overture_Local_Graph\\aeris_overbuild\\data\\overture\\transportation_segments.geojsonseq"
+}
